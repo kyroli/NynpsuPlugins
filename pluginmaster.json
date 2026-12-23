@@ -1,13 +1,13 @@
 [
   {
-    "Author": "UnknownX, AtmoOmen, Nynpsu",
+    "Author": "UnknownX, AtmoOmen, Nypasu",
     "Name": "A Realm Recorded Lite",
     "InternalName": "ARealmRecordedLite",
     "AssemblyVersion": "1.0.8.0",
     "Description": "使用 /record 指令打开配置界面\n如显示相关指令未解锁，请去摩杜纳第七天堂找异国的诗人完成任务「回顾英雄诗篇」\n\n支持全副本自动录制、回放管理、列表搜索与后台无感压缩（NTFS）。",
     "Changelog": "1.0.8.0:\n- 适配新版国服 Dalamud，优化字体显示与界面缩放支持\n- 优化启动加载速度与卸载清理，提升整体稳定性",
     "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/kyroli/ARealmRecordedLite",
+    "RepoUrl": "https://github.com/nypasu/ARealmRecordedLite",
     "Punchline": "A Realm Recorded 精简版",
     "Tags": [
       "ARealmRecordedLite",
@@ -22,9 +22,9 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "IconUrl": "https://raw.githubusercontent.com/goatcorp/PluginDistD17/main/stable/ARealmRecorded/images/icon.png",
-    "DownloadLinkInstall": "https://github.com/kyroli/ARealmRecordedLite/releases/latest/download/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/kyroli/ARealmRecordedLite/releases/latest/download/latest.zip",
-    "DownloadLinkTesting": "https://github.com/kyroli/ARealmRecordedLite/releases/latest/download/latest.zip",
+    "DownloadLinkInstall": "https://github.com/nypasu/ARealmRecordedLite/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/nypasu/ARealmRecordedLite/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/nypasu/ARealmRecordedLite/releases/latest/download/latest.zip",
     "DownloadCount": 0
   }
 ]
